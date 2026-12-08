@@ -6,10 +6,10 @@ LetsPlay is a Flutter-based mobile application that connects gamers with gaming 
 The platform provides three dedicated roles: Customer, Playmate (Service Provider), and Admin, each with different features and responsibilities.
 
 ## ✨ Features
-<img width="230" height="560" alt="image" src="https://github.com/user-attachments/assets/e2471085-be15-4835-8785-f98adf9a3238" />
-<img width="230" height="560" alt="image" src="https://github.com/user-attachments/assets/6ad4c0b8-71b0-48ad-911d-9dedc91e6d64" />
-<img width="230" height="560" alt="image" src="https://github.com/user-attachments/assets/05e54465-0029-4797-a9d8-4ad1f90c19ae" />
-<img width="230" height="560" alt="image" src="https://github.com/user-attachments/assets/68574503-91fb-4dbc-ba42-4d8805982988" />
+<img width="250" height="560" alt="image" src="https://github.com/user-attachments/assets/e2471085-be15-4835-8785-f98adf9a3238" />
+<img width="250" height="560" alt="image" src="https://github.com/user-attachments/assets/6ad4c0b8-71b0-48ad-911d-9dedc91e6d64" />
+<img width="250" height="560" alt="image" src="https://github.com/user-attachments/assets/05e54465-0029-4797-a9d8-4ad1f90c19ae" />
+<img width="250" height="560" alt="image" src="https://github.com/user-attachments/assets/68574503-91fb-4dbc-ba42-4d8805982988" />
 
 ### 👤 Customer
 - Register and log in.
@@ -21,9 +21,11 @@ The platform provides three dedicated roles: Customer, Playmate (Service Provide
 - Communicate with Playmates.
 - Receive notifications.
 - Manage personal profiles.
+
 ### Customer Dashboard
 <img width="272" height="564" alt="image" src="https://github.com/user-attachments/assets/d749a7d3-134e-4497-9889-9e9dbfcae061" />
 <img width="263" height="564" alt="image" src="https://github.com/user-attachments/assets/e09916f2-fcdb-4142-8616-64cd447d7782" />
+
 ### Playmate Information Page
 <img width="261" height="562" alt="image" src="https://github.com/user-attachments/assets/e8cb3009-b648-4ab1-ac36-54954727e7b4" />
 <img width="545" height="568" alt="image" src="https://github.com/user-attachments/assets/e8f4d5e1-2f7f-49b3-b528-4bf16cb02c19" />
