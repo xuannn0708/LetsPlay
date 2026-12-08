@@ -1,4 +1,4 @@
-<img width="284" height="561" alt="image" src="https://github.com/user-attachments/assets/b7ae8d04-346d-447b-9a1b-b8abc962af21" /># LetsPlay
+# LetsPlay
 <p align="center"><img width="180" height="180" alt="app_icon1" src="https://github.com/user-attachments/assets/1caef651-efad-4289-9167-88b24bc73e71" />
 
 LetsPlay is a Flutter-based mobile application that connects gamers with gaming companions (Playmates). Users can discover gaming services, explore Playmate profiles, book gaming sessions, and communicate with service providers.
