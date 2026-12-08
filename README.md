@@ -35,6 +35,8 @@ The platform provides three dedicated roles: Customer, Playmate (Service Provide
 <img width="220" height="446" alt="image" src="https://github.com/user-attachments/assets/6c7949b8-d2e1-42c2-8819-d0c3154f7191" />
 <img width="218" height="461" alt="image" src="https://github.com/user-attachments/assets/a76c405a-9c2f-4e78-a9a9-a38fa5dd9071" />
 <img width="212" height="457" alt="image" src="https://github.com/user-attachments/assets/eb32d99d-e5ea-4b0d-979f-24f15086e684" />
+<img width="230" height="482" alt="image" src="https://github.com/user-attachments/assets/f90c987c-b13b-48d1-a752-5470605d4628" />
+
 
 ### 🎮 Playmate (Service Provider)
 - Manage personal profiles.
@@ -49,7 +51,12 @@ The platform provides three dedicated roles: Customer, Playmate (Service Provide
 <img width="214" height="455" alt="image" src="https://github.com/user-attachments/assets/006ba1f8-40ff-4723-b4f6-5e0e4f16db43" />
 <img width="218" height="456" alt="image" src="https://github.com/user-attachments/assets/9dbb6e0f-c214-465d-8b4c-6aef7c0588ec" />
 <img width="212" height="418" alt="image" src="https://github.com/user-attachments/assets/eaaba3fd-912f-4b22-b3fb-9496accc6256" />
-
+<img width="543" height="563" alt="image" src="https://github.com/user-attachments/assets/a17f8143-4b65-4dfc-8ff3-e501b0c83165" />
+<img width="203" height="415" alt="image" src="https://github.com/user-attachments/assets/6c33f3cc-3bd7-43de-8982-f8bda07c4fa3" />
+<img width="273" height="559" alt="image" src="https://github.com/user-attachments/assets/dc165a36-96b3-42f4-8c12-42b8f33b0f7f" />
+<img width="275" height="593" alt="image" src="https://github.com/user-attachments/assets/9bec146f-d638-4127-a93e-51398351280e" />
+<img width="220" height="446" alt="image" src="https://github.com/user-attachments/assets/6c7949b8-d2e1-42c2-8819-d0c3154f7191" />
+<img width="218" height="461" alt="image" src="https://github.com/user-attachments/assets/a76c405a-9c2f-4e78-a9a9-a38fa5dd9071" />
 
 ### 🛡️ Admin
 - Manage customer and Playmate accounts.
@@ -58,6 +65,12 @@ The platform provides three dedicated roles: Customer, Playmate (Service Provide
 - Monitor bookings.
 - Handle complaints and disputes.
 - View platform statistics and reports.
+<img width="194" height="405" alt="image" src="https://github.com/user-attachments/assets/f7b67c4a-d120-4877-86b6-b4790bf3e099" />
+<img width="192" height="393" alt="image" src="https://github.com/user-attachments/assets/d7432e8b-9130-48a9-87d0-e15f7533f9a1" />
+<img width="183" height="345" alt="image" src="https://github.com/user-attachments/assets/5445fc4b-a0a7-4b5e-a06b-f4b8bec1e8b7" />
+<img width="200" height="417" alt="image" src="https://github.com/user-attachments/assets/5acbefd6-5f95-4d4b-b62e-7508d396df84" />
+<img width="172" height="376" alt="image" src="https://github.com/user-attachments/assets/46bf4a40-1847-40cd-8952-ea597ef7ec20" />
+
 
 ### 🌙 Additional Features
 - Light and Dark Mode.
@@ -65,6 +78,9 @@ The platform provides three dedicated roles: Customer, Playmate (Service Provide
 - Real-time database integration.
 - Push notifications.
 - Responsive Flutter UI.
+<img width="270" height="560" alt="image" src="https://github.com/user-attachments/assets/d34174bb-d2c0-4225-aa19-176ac38eb945" />
+<img width="269" height="566" alt="image" src="https://github.com/user-attachments/assets/a458e906-795c-45b1-a66b-e63c9a692277" />
+<img width="270" height="558" alt="image" src="https://github.com/user-attachments/assets/8755643d-1ea6-45b4-8bf7-f5305c9afb1f" />
 
 ## 🛠️ Technology Stack
 
