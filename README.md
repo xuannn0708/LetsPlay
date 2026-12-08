@@ -32,6 +32,7 @@ The platform provides three dedicated roles: Customer, Playmate (Service Provide
 <img width="531" height="566" alt="image" src="https://github.com/user-attachments/assets/a3e9cd43-68c8-4786-87b4-24643d23d1a8" />
 <img width="262" height="561" alt="image" src="https://github.com/user-attachments/assets/3f2b43fc-ff74-456c-83f9-e33c8ce447c9" />
 <img width="272" height="567" alt="image" src="https://github.com/user-attachments/assets/7f8aecf9-c158-4e84-a143-ee29f28660d1" />
+### My Bookings Page
 <img width="543" height="563" alt="image" src="https://github.com/user-attachments/assets/a17f8143-4b65-4dfc-8ff3-e501b0c83165" />
 <img width="203" height="415" alt="image" src="https://github.com/user-attachments/assets/6c33f3cc-3bd7-43de-8982-f8bda07c4fa3" />
 <img width="273" height="559" alt="image" src="https://github.com/user-attachments/assets/dc165a36-96b3-42f4-8c12-42b8f33b0f7f" />
