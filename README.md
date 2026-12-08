@@ -9,7 +9,7 @@ The platform provides three dedicated roles: Customer, Playmate (Service Provide
 <img width="264" height="583" alt="image" src="https://github.com/user-attachments/assets/e2471085-be15-4835-8785-f98adf9a3238" />
 <img width="269" height="562" alt="image" src="https://github.com/user-attachments/assets/6ad4c0b8-71b0-48ad-911d-9dedc91e6d64" />
 <img width="269" height="565" alt="image" src="https://github.com/user-attachments/assets/05e54465-0029-4797-a9d8-4ad1f90c19ae" />
-<img width="284" height="561" alt="image" src="https://github.com/user-attachments/assets/b22924ef-11ff-4a1c-b35f-fd412a6a01e0" />
+<img width="268" height="563" alt="image" src="https://github.com/user-attachments/assets/68574503-91fb-4dbc-ba42-4d8805982988" />
 
 ### 👤 Customer
 - Register and log in.
