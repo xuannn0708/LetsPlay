@@ -11,7 +11,7 @@ The platform provides three dedicated roles: Customer, Playmate (Service Provide
 <img width="250" height="560" alt="image" src="https://github.com/user-attachments/assets/05e54465-0029-4797-a9d8-4ad1f90c19ae" />
 <img width="250" height="560" alt="image" src="https://github.com/user-attachments/assets/68574503-91fb-4dbc-ba42-4d8805982988" />
 
-### 👤 Customer
+## 👤 Customer
 - Register and log in.
 - Browse popular games and gaming services.
 - Search and filter Playmates.
@@ -22,35 +22,35 @@ The platform provides three dedicated roles: Customer, Playmate (Service Provide
 - Receive notifications.
 - Manage personal profiles.
 
-### Customer Dashboard
+## Customer Dashboard
 <img width="272" height="564" alt="image" src="https://github.com/user-attachments/assets/d749a7d3-134e-4497-9889-9e9dbfcae061" />
 <img width="263" height="564" alt="image" src="https://github.com/user-attachments/assets/e09916f2-fcdb-4142-8616-64cd447d7782" />
 
-### Playmate Information Page
+## Playmate Information Page
 <img width="261" height="562" alt="image" src="https://github.com/user-attachments/assets/e8cb3009-b648-4ab1-ac36-54954727e7b4" />
 <img width="545" height="568" alt="image" src="https://github.com/user-attachments/assets/e8f4d5e1-2f7f-49b3-b528-4bf16cb02c19" />
 <img width="531" height="566" alt="image" src="https://github.com/user-attachments/assets/a3e9cd43-68c8-4786-87b4-24643d23d1a8" />
 
-### My Bookings Page
+## My Bookings Page
 <img width="262" height="561" alt="image" src="https://github.com/user-attachments/assets/3f2b43fc-ff74-456c-83f9-e33c8ce447c9" />
 <img width="272" height="567" alt="image" src="https://github.com/user-attachments/assets/7f8aecf9-c158-4e84-a143-ee29f28660d1" />
 <img width="543" height="563" alt="image" src="https://github.com/user-attachments/assets/a17f8143-4b65-4dfc-8ff3-e501b0c83165" />
 
-### Post Page
+## Post Page
 <img width="273" height="559" alt="image" src="https://github.com/user-attachments/assets/6c33f3cc-3bd7-43de-8982-f8bda07c4fa3" />
 <img width="273" height="559" alt="image" src="https://github.com/user-attachments/assets/dc165a36-96b3-42f4-8c12-42b8f33b0f7f" />
 <img width="275" height="593" alt="image" src="https://github.com/user-attachments/assets/9bec146f-d638-4127-a93e-51398351280e" />
 
-### Message Page
+## Message Page
 <img width="220" height="446" alt="image" src="https://github.com/user-attachments/assets/6c7949b8-d2e1-42c2-8819-d0c3154f7191" />
 <img width="218" height="461" alt="image" src="https://github.com/user-attachments/assets/a76c405a-9c2f-4e78-a9a9-a38fa5dd9071" />
 
-### Profile Page
+## Profile Page
 <img width="212" height="457" alt="image" src="https://github.com/user-attachments/assets/eb32d99d-e5ea-4b0d-979f-24f15086e684" />
 <img width="230" height="482" alt="image" src="https://github.com/user-attachments/assets/f90c987c-b13b-48d1-a752-5470605d4628" />
 
 
-### 🎮 Playmate (Service Provider)
+## 🎮 Playmate (Service Provider)
 - Manage personal profiles.
 - Create and manage gaming service listings.
 - Set service prices and availability.
@@ -59,30 +59,30 @@ The platform provides three dedicated roles: Customer, Playmate (Service Provide
 - Communicate with customers.
 - View ratings, reviews, and earnings.
 
-### Playmate Dashboard
+## Playmate Dashboard
 <img width="192" height="402" alt="image" src="https://github.com/user-attachments/assets/38260991-ef8a-4bb3-9446-b57c9a764995" />
 <img width="436" height="459" alt="image" src="https://github.com/user-attachments/assets/458881ea-19ec-40a5-a0ac-4de5588947d6" />
 <img width="214" height="455" alt="image" src="https://github.com/user-attachments/assets/006ba1f8-40ff-4723-b4f6-5e0e4f16db43" />
 
-### Booking Page
+## Booking Page
 <img width="218" height="456" alt="image" src="https://github.com/user-attachments/assets/9dbb6e0f-c214-465d-8b4c-6aef7c0588ec" />
 
-### Earning Page
+## Earning Page
 <img width="212" height="418" alt="image" src="https://github.com/user-attachments/assets/eaaba3fd-912f-4b22-b3fb-9496accc6256" />
 
-### Review Page
+## Review Page
 <img width="543" height="563" alt="image" src="https://github.com/user-attachments/assets/a17f8143-4b65-4dfc-8ff3-e501b0c83165" />
 
-### Post Page
+## Post Page
 <img width="203" height="415" alt="image" src="https://github.com/user-attachments/assets/6c33f3cc-3bd7-43de-8982-f8bda07c4fa3" />
 <img width="273" height="559" alt="image" src="https://github.com/user-attachments/assets/dc165a36-96b3-42f4-8c12-42b8f33b0f7f" />
 <img width="275" height="593" alt="image" src="https://github.com/user-attachments/assets/9bec146f-d638-4127-a93e-51398351280e" />
 
-### Message Page
+## Message Page
 <img width="220" height="446" alt="image" src="https://github.com/user-attachments/assets/6c7949b8-d2e1-42c2-8819-d0c3154f7191" />
 <img width="218" height="461" alt="image" src="https://github.com/user-attachments/assets/a76c405a-9c2f-4e78-a9a9-a38fa5dd9071" />
 
-### 🛡️ Admin
+## 🛡️ Admin
 - Manage customer and Playmate accounts.
 - Review Playmate verification requests.
 - Manage gaming service listings.
@@ -96,7 +96,7 @@ The platform provides three dedicated roles: Customer, Playmate (Service Provide
 <img width="172" height="376" alt="image" src="https://github.com/user-attachments/assets/46bf4a40-1847-40cd-8952-ea597ef7ec20" />
 
 
-### 🌙 Additional Features
+## 🌙 Additional Features
 - Light and Dark Mode.
 - Firebase authentication.
 - Real-time database integration.
