@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "33224496038",
+    "project_id": "letsplay-d968d",
+    "storage_bucket": "letsplay-d968d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:33224496038:android:44d19b1a7ee5e646a33567",
+        "android_client_info": {
+          "package_name": "com.letsplay.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "33224496038-utnt07tniv431ah0pk2b7m8f7fhdr0vo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.letsplay.app",
+            "certificate_hash": "a1005be8a99cb21045b753896636f5b27da03a42"
+          }
+        },
+        {
+          "client_id": "33224496038-sgs78vbfngjerj04vla1i9bhrppae59d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuTp-b677YweBkqGGckljenlwR6TpFCyU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "33224496038-sgs78vbfngjerj04vla1i9bhrppae59d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

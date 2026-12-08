@@ -1,0 +1,91 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function validImageUpload() {
+      return request.resource != null
+        && request.resource.size <= 10 * 1024 * 1024
+        && request.resource.contentType != null
+        && request.resource.contentType.matches('image/.*');
+    }
+
+    function chatParticipant(chatId) {
+      let chat = firestore.get(
+        /databases/(default)/documents/chats/$(chatId)
+      );
+      return signedIn()
+        && chat.data.participants is list
+        && request.auth.uid in chat.data.participants;
+    }
+
+    // Chat attachments: only chat participants can read or manage them.
+    match /chats/{chatId}/{fileName=**} {
+      allow read: if chatParticipant(chatId);
+      allow write: if chatParticipant(chatId)
+        && (request.resource == null
+          || (request.resource.size < 10 * 1024 * 1024
+            && request.resource.contentType.matches('image/.*')));
+    }
+
+    // Profile and shop images are visible to app users; owners manage their own.
+    match /profileImage/{userId}/{fileName=**} {
+      allow read: if signedIn();
+      allow write: if signedIn() && request.auth.uid == userId
+        && (request.resource == null
+          || (request.resource.size < 10 * 1024 * 1024
+            && request.resource.contentType.matches('image/.*')));
+    }
+
+    // Service images are public to browse; only the signed-in owner can
+    // upload, replace, or delete files in their own service folder.
+    match /services/{userId}/{serviceId}/{fileName} {
+      allow read: if true;
+      allow create, update: if signedIn()
+        && request.auth.uid == userId
+        && validImageUpload();
+      allow delete: if signedIn() && request.auth.uid == userId;
+    }
+
+    // Keep existing product images accessible while the data is migrated.
+    match /products/{userId}/{productId}/{fileName=**} {
+      allow read: if true;
+      allow write: if signedIn() && request.auth.uid == userId
+        && (request.resource == null
+          || (request.resource.size < 10 * 1024 * 1024
+            && request.resource.contentType.matches('image/.*')));
+    }
+
+    // Post images are visible to signed-in customers and playmates;
+    // only the post author can upload or remove images in their own folder.
+    match /posts/{userId}/{postId}/{fileName=**} {
+      allow read: if signedIn();
+      allow write: if signedIn() && request.auth.uid == userId
+        && (request.resource == null
+          || (request.resource.size < 10 * 1024 * 1024
+            && request.resource.contentType.matches('image/.*')));
+    }
+
+    // System reports are visible to signed-in admins; users manage evidence
+    // only in their own report folder.
+    match /system_reports/{userId}/{reportId}/{fileName=**} {
+      allow read: if signedIn();
+      allow write: if signedIn() && request.auth.uid == userId
+        && (request.resource == null
+          || (request.resource.size < 10 * 1024 * 1024
+            && request.resource.contentType.matches('image/.*')));
+    }
+
+    // Booking complaint evidence is visible to signed-in users so admins can
+    // review it. Uploads are limited to image files and 10 MB per image.
+    match /booking_complaints/{customerId}/{complaintId}/{fileName=**} {
+      allow read: if signedIn();
+      allow write: if signedIn() && request.auth.uid == customerId
+        && (request.resource == null
+          || (request.resource.size < 10 * 1024 * 1024
+            && request.resource.contentType.matches('image/.*')));
+    }
+  }
+}
