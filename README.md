@@ -125,8 +125,17 @@ LetsPlay/
 │   ├── models/
 │   └── theme/
 ├── test/
+├── web/
+├── windows/
+├── README.md
+├── analysis_options.yaml
+├── devtools_options.yaml
+├── firebase.json
+├── firestore.indexes.json
+├── letsplay.iml
+├── package-lock.json
 ├── pubspec.yaml
-└── README.md
+└── storage.rules
 ```
 
 *The folder structure above is a general overview. Actual directories may differ depending on the current project.*
