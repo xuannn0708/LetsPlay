@@ -1,4 +1,4 @@
-# LetsPlay
+<img width="284" height="561" alt="image" src="https://github.com/user-attachments/assets/b7ae8d04-346d-447b-9a1b-b8abc962af21" /># LetsPlay
 <p align="center"><img width="180" height="180" alt="app_icon1" src="https://github.com/user-attachments/assets/1caef651-efad-4289-9167-88b24bc73e71" />
 
 LetsPlay is a Flutter-based mobile application that connects gamers with gaming companions (Playmates). Users can discover gaming services, explore Playmate profiles, book gaming sessions, and communicate with service providers.
@@ -6,6 +6,10 @@ LetsPlay is a Flutter-based mobile application that connects gamers with gaming 
 The platform provides three dedicated roles: Customer, Playmate (Service Provider), and Admin, each with different features and responsibilities.
 
 ## ✨ Features
+<img width="264" height="583" alt="image" src="https://github.com/user-attachments/assets/e2471085-be15-4835-8785-f98adf9a3238" />
+<img width="269" height="562" alt="image" src="https://github.com/user-attachments/assets/6ad4c0b8-71b0-48ad-911d-9dedc91e6d64" />
+<img width="269" height="565" alt="image" src="https://github.com/user-attachments/assets/05e54465-0029-4797-a9d8-4ad1f90c19ae" />
+<img width="284" height="561" alt="image" src="https://github.com/user-attachments/assets/b22924ef-11ff-4a1c-b35f-fd412a6a01e0" />
 
 ### 👤 Customer
 - Register and log in.
