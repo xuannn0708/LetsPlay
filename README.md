@@ -1,2 +1,155 @@
 # LetsPlay
-LetsPlay is a Flutter-based gaming marketplace that connects gamers with playmates. It allows users to discover gaming services, book playmates, chat, and manage sessions, with dedicated Playmate and Admin features. Powered by Firebase.
+
+LetsPlay is a Flutter-based mobile application that connects gamers with gaming companions (Playmates). Users can discover gaming services, explore Playmate profiles, book gaming sessions, and communicate with service providers.
+
+The platform provides three dedicated roles: Customer, Playmate (Service Provider), and Admin, each with different features and responsibilities.
+
+## ✨ Features
+
+### 👤 Customer
+- Register and log in.
+- Browse popular games and gaming services.
+- Search and filter Playmates.
+- View Playmate profiles, ratings, and services.
+- Book gaming sessions.
+- Manage bookings and booking history.
+- Communicate with Playmates.
+- Receive notifications.
+- Manage personal profiles.
+
+### 🎮 Playmate (Service Provider)
+- Manage personal profiles.
+- Create and manage gaming service listings.
+- Set service prices and availability.
+- Receive and manage booking requests.
+- Accept or reject bookings.
+- Communicate with customers.
+- View ratings, reviews, and earnings.
+
+### 🛡️ Admin
+- Manage customer and Playmate accounts.
+- Review Playmate verification requests.
+- Manage gaming service listings.
+- Monitor bookings.
+- Handle complaints and disputes.
+- View platform statistics and reports.
+
+### 🌙 Additional Features
+- Light and Dark Mode.
+- Firebase authentication.
+- Real-time database integration.
+- Push notifications.
+- Responsive Flutter UI.
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Flutter | Cross-platform mobile development |
+| Dart | Application programming language |
+| Firebase Authentication | User authentication |
+| Cloud Firestore | Application database |
+| Firebase Storage | Image and file storage |
+| Firebase Cloud Messaging | Push notifications |
+| Cloud Functions | Backend operations |
+| Provider | State management |
+
+## 📋 Requirements
+
+Before running the project, install:
+
+- Flutter SDK
+- Dart SDK
+- Android Studio or Visual Studio Code
+- Android Emulator or a physical Android device
+- Git
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/YOUR-USERNAME/LetsPlay.git
+```
+
+### 2. Open the Project
+
+```bash
+cd LetsPlay
+```
+
+### 3. Install Dependencies
+
+```bash
+flutter pub get
+```
+
+### 4. Firebase Configuration
+
+The project uses Firebase for authentication, database operations, file storage, notifications, and backend functionality.
+
+The existing Firebase configuration is provided through:
+
+```text
+lib/firebase_options.dart
+```
+
+Ensure the Firebase project configuration and required Android Google Services configuration are available.
+
+Do not replace the existing Firebase project configuration with your own unless you intend to connect a different Firebase project.
+
+### 5. Run the Application
+
+```bash
+flutter run
+```
+
+To check connected devices:
+
+```bash
+flutter devices
+```
+
+## 📁 Project Structure
+
+```text
+LetsPlay/
+├── android/
+├── assets/
+├── lib/
+│   ├── main.dart
+│   ├── firebase_options.dart
+│   ├── services/
+│   ├── screens/
+│   ├── widgets/
+│   ├── models/
+│   └── theme/
+├── test/
+├── pubspec.yaml
+└── README.md
+```
+
+*The folder structure above is a general overview. Actual directories may differ depending on the current project.*
+
+## 🧪 Run Tests
+
+Check the project for potential issues:
+
+```bash
+flutter analyze
+```
+
+Run automated tests:
+
+```bash
+flutter test
+```
+
+## 📌 Project Information
+
+- Project Name: LetsPlay
+- Platform: Mobile Application
+- Framework: Flutter
+- Backend: Firebase
+- Project Type: Gaming Service Marketplace
+
